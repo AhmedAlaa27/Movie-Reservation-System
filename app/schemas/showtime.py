@@ -1,0 +1,1 @@
+# Showtime Pydantic schema

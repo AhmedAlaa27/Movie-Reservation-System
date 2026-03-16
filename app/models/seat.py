@@ -1,0 +1,1 @@
+# Seat SQLAlchemy model

@@ -1,0 +1,1 @@
+# Seat Pydantic schema
